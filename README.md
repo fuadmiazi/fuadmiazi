@@ -1,8 +1,7 @@
-# Hi there 👋, welcome to my GitHub Profile!
+# Fuad Hasan
+MSc Software Engineering student at the University of Hertfordshire (finishing October 2027), based in Hatfield, UK. Seeking graduate and junior software engineer roles.
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://twitter.com/fuadisawesome" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="fuadisawesome" height="30" width="40" /></a>  <br> <a href="https://linkedin.com/in/fuadmiazi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="fuadmiazi" height="30" width="40" /></a>  <br> <a href="https://fb.com/fuadmiazi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="fuadmiazi" height="30" width="40" /></a>  <br>
-</p>
+I am building backend skills in Java and Spring Boot, with front-end experience in React. Previously Junior Software Engineer at Banglafire Solution Limited, where I built client and company websites with React, Node.js, Express and MongoDB.
 
-
+**Stack:** Java, Spring Boot, REST APIs, React, Node.js, Express, MongoDB, MySQL, Git
+**Links:** LinkedIn linkedin.com/in/fuadmiazi · Portfolio fuadhasan.co.uk
